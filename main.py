@@ -2,7 +2,7 @@ import os, json, re, math
 
 indir = os.environ.get("MAKEFUN_INPUT_DIR", "/input")
 outdir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-fname = [f for f in os.listdir(indir) if f.endswith(".in")][0]
+fname = next(f for f in os.listdir(indir) if f.endswith(".in"))
 case = json.load(open(os.path.join(indir, fname), encoding="utf-8"))
 events = case["events"]
 request = case["request"]
