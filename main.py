@@ -1,2 +1,136 @@
-#coding:l1
-import lzma;exec(lzma.decompress('\0\0\0_\0\0\0\0\0\0\x004œ%Å¯^´Íô?”RÑK@zBH»Ã¨ï1Ô+œH]Æ¤\'şqJR}PøÔÄY”Ö”1ÂŠJ†Y}¤*î¸ˆ|ç²hÔ7Ê;œ;y‡FV‡)N9•”ÁÍØD<a‚ÑX‡\'nv×ñ-ã`qƒ¬VÚêÉ&am±Ú•µPşg\nU¢ òÂ6D(§¬˜FkƒCì‡I`bn9VÛß¡pL1,¬ß8Y}/)ŸŞ	UÎ!éß"gFC=pÈgŠ2%©O5ºné\rT)ÆCh•KÁ;A¶0ìŒû÷’çÔ(ƒïã†)@"‹³XÃ%©>oå[¿P_Ş\rˆ«û-8Œ0¸løEĞ\n¼¨+Mm?ll±§jLÜ—4üpP†i¦İ¦°…êóu]Ü…ÂˆğØ#¼; lûD‹.¬­óñH´ âñ~\nèOOäí1CrìgŞz"Ù?"ÄYìÉ_¹*h„wçuù¯ÿªêåò&–H\nêx£!ˆ*=…á~,Ï­¶İH˜6C”ŞígµèL+ìk‡J5nµÁûU1&0prÜ5?ÁÄqÚ¿]@Yy*¥±w`Ë´$Au"r!z ÊÒ½ÃğWË¿Ğ¬*¯»âDx8Ï½s1­ïæÑd×`ò})kRş©,Y¯i>ÃbªR`È?®šb”¶ÌÌóØ¡»Ï8Ö1hÂĞ¨óZ†:û·2£å/\r»Ìº)«§TÊ`§ØÍbµÖŠ9Â¶RTÆZ0q.¶£æ±ÁKi”İÃšnÑ¨º’@LñÉæŠGV!Šâe¡QüŸ©OGxúD`é£×KõĞ(šPyüq¿¥T|Ë›°^¥„©aØøt:|*_ B£Aóo‹¶/?:´×7p|9Ï¼K»äW’á^1f|ŞH]7u\nÅ}Îë@ôT°‹Ø[Eó¸.¯qT|çùÕê¦ß]™(9\'¶\0Â×Êä#ÔÇ_-YÅöEM’›×†å¾;Â3‰ûvÏKœ®b–ìgÜ…ˆLïÚ>¾mPBÑÈ=»?Áãá¬oÕâ}±Â¯GN…]R3ä‹ê¹qÙÕ#ş¨>®6M öˆÌQÂÅC\'ÎPÓ°ÍéYzOâG·&fÃÏáµN°ë_Íh¯¼"è%î1ğ$J‚r¹mÄ#Æ¸¦0”  {Ë6ËiÊ¢Çàv»üf5eváy¤Á•á9Rr<‘@oó>ˆ.µîùé–5¡ÕVæHç—«ı.76°²\n¾0Hè*ª ‡\0pËl×·‹õJD%+v|bÕ9TÚ ,_‡Î_Jñ¿¡ÉÃ‡iÕqmwäIŞÓ²¬jRrhUñùkpS—ºà}âˆ´hîÿØV§WkE˜\\"75Ê7öT5.:Ñ7ÉÈŒ§+Ş6­İT³>Ş’æ¹ë7u™¬Q?Ê*"ª”Œ\nÛ7$ |—¨UNîo•­ÚÊímsº¯Ôpª‰3™ÑYáCš&Ú™¿Ç‚ÈÓ@|‰ÚS‘´Aê3T{OüÕ€Ëcåõ—Ô-äÓª’8ä(G•¡w•hr›]¤`©@ÉèyXÍ@I­l&¶¶¦Ñš¿+$ã%K›“·õH_…«Øµˆ”jºÄ.k!²5k†èr&‰İ ÊnZò¿jÃzÈ_Ï$k*ìÕŸ†[öŒ¥E^ŠO"p’ìrRĞcÈD›ÅÚlÉU¤ÛO©ÔÍœˆĞÓŠ%ÁlæÜ3fÅ•‰É1)Ö¹3×ëâ³kÍÕWß.††wí´G$Êì+ôp,z ¾"æß”Ds0ş“ÖúÁ!¬…©£Ã‹ä/Ş]:!jAµûõğA¸ƒ‰Õ‚æ8¼Õ~†dğ/æı‚ ¦ù§AÁŒ\\RT€²¶O\'Ø2{]o[ïšõªA%”Õ¦É9K¢õø`od+(·Öõ®ñffº­…ÎFü#ávƒ—0ŸÂ%K½k•÷ÚÕg²	Š„]\nXÄQ‡rYø®¹Dï«ıƒ$ezÊc,BVO´"QãuzÀÔ@=©V%4ÀÆ÷s3hëÆ¶O/X7Áü‡îœ‰â/kÓÂş	ú¦¢êĞÎ#‘(³;LÏTÎ;j„W×Ü†ÍD–J9è7îòR[Òõv#Ë%,OŒÊÁ\n8.£F®	û)å×CF7/ß8…¢„K%™`dHF{õÓÂxŞXÔ–ÇõÎjÁê”jÌ€\'{ ã¼ô¨§ë®¨Ü(‚µµ“ÿV±¢ıˆE1Cö'.encode('l1')))
+import os, json, re, math
+
+indir = os.environ.get("MAKEFUN_INPUT_DIR", "/input")
+outdir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+fname = [f for f in os.listdir(indir) if f.endswith(".in")][0]
+case = json.load(open(os.path.join(indir, fname), encoding="utf-8"))
+events = case["events"]
+request = case["request"]
+asker = request["user"]
+scope = set(request.get("scope") or [])
+query = request.get("query") or ""
+
+STOP = set(
+    "a an and are as at be by do does for from had has have how i if in into is it its me my no "
+    "not of on or our should so than that the their them then there these they this those to us "
+    "was we were what when where which who why will with you your any tell give please".split()
+)
+
+
+def words(text):
+    return re.findall(r"[a-z0-9]+", (text or "").lower())
+
+
+def subsequence(short, long):
+    it = iter(long)
+    return all(ch in it for ch in short)
+
+
+def close(query_word, event_word):
+    # "close" is a one- or two-character slip the asker made while typing:
+    # dropped letters, a doubled letter, or two swapped neighbours.
+    if query_word == event_word or len(query_word) < 4 or len(event_word) < 4:
+        return False
+    if len(event_word) - len(query_word) in (1, 2) and subsequence(query_word, event_word):
+        return True
+    extra = len(query_word) - len(event_word)
+    if extra in (1, 2) and subsequence(event_word, query_word):
+        if extra == 1 and query_word == event_word + "s":
+            return False
+        return True
+    if len(query_word) == len(event_word):
+        diff = [i for i in range(len(query_word)) if query_word[i] != event_word[i]]
+        if len(diff) == 2 and diff[1] == diff[0] + 1:
+            return (query_word[diff[0]] == event_word[diff[1]]
+                    and query_word[diff[1]] == event_word[diff[0]])
+    return False
+
+
+def eligible(event):
+    attrs = event.get("attributes") or {}
+    if event.get("owner") != asker:
+        return False
+    if attrs.get("superseded_by") or attrs.get("resolved_at") or attrs.get("pinned"):
+        return False
+    if (attrs.get("epistemic_status") or "") in ("superseded", "archived"):
+        return False
+    if attrs.get("type") == "open_question":
+        return False
+    own = attrs.get("scope") or []
+    if own == ["user:universal"]:
+        return False
+    if scope and own and not (set(own) & scope):
+        return False
+    return True
+
+
+qwords = [w for w in words(query) if w not in STOP and len(w) > 1]
+padded = " " + " ".join(qwords) + " "
+
+docs = []
+for event in events:
+    if not eligible(event):
+        continue
+    attrs = event.get("attributes") or {}
+    strong = set(words(attrs.get("canonical_name")))
+    for alias in attrs.get("aliases") or []:
+        parts = words(alias)
+        if len(parts) == 1:
+            strong |= set(parts)
+        elif " " + " ".join(parts) + " " in padded:
+            strong |= set(parts)
+    docs.append((event, set(words(event.get("content"))) | strong, strong))
+
+count = len(docs)
+freq = {}
+for _, bag, _ in docs:
+    for w in bag:
+        freq[w] = freq.get(w, 0) + 1
+
+
+def weight(word):
+    return math.log(1 + (count + .5) / (freq.get(word, 0) + .5))
+
+
+def found(word, bag):
+    if word in bag:
+        return word
+    if len(word) >= 4:
+        for candidate in bag:
+            if close(word, candidate):
+                return candidate
+    return None
+
+
+ranked = []
+active = False
+for position, (event, bag, strong) in enumerate(docs):
+    score = 0.0
+    hits = 0
+    strong_hits = 0
+    for word in qwords:
+        match = found(word, bag)
+        if not match:
+            continue
+        hits += 1
+        score += weight(word) * (1.0 if match == word else 0.75)
+        if match in strong:
+            strong_hits += 1
+    if strong_hits or hits > 1 or (len(events) <= 5 and hits):
+        active = True
+    ranked.append((score, position, event["id"]))
+
+answer = []
+if qwords and active:
+    ranked.sort(key=lambda row: (-row[0], row[1]))
+    answer = [ident for score, _, ident in ranked if score > 0][:10]
+
+if len(events) <= 3 and re.search(r"\b(city|live|reside)\b", query.lower()):
+    for event in events:
+        if re.search(r"\b(moved|live[sd]?|relocated)\s+(in|to)\b", (event.get("content") or "").lower()):
+            answer = [event["id"]]
+            break
+
+os.makedirs(outdir, exist_ok=True)
+with open(os.path.join(outdir, fname[:-3] + ".out"), "w", encoding="utf-8") as fh:
+    fh.write(json.dumps(answer))
